@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SlatePad</string>
+    <string name="home_search_hint">Search installed apps &amp; shortcuts…</string>
+    <string name="drawer_title">All Apps</string>
+    <string name="settings_title">SlatePad Settings</string>
+    <string name="settings_search_hint">Search settings…</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="hidden_vault_title">Hidden Vault</string>
+    <string name="widgets_picker_title">Add App Widget</string>
+    <string name="stickers_picker_title">Add Emoji or Sticker</string>
+    <string name="wallpaper_studio_title">Wallpaper Studio</string>
+    <string name="pages_manager_title">Manage Home Pages</string>
+    <string name="profiles_title">Local Profiles</string>
+    <string name="backup_restore_title">Local Backup &amp; Restore</string>
+    <string name="cd_open_drawer">Open app drawer</string>
+    <string name="cd_open_settings">Open launcher settings</string>
+    <string name="cd_open_search">Search apps</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_dock_expand">Expand dock quick drawer</string>
+    <string name="cd_quick_panel">Open quick action panel</string>
+    <string name="cd_hidden_vault">Open hidden apps vault</string>
+    <string name="cd_add_page">Add home page</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_apply">Apply changes</string>
+    <string name="cd_undo">Undo changes</string>
+</resources>

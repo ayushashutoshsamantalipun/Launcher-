@@ -1,0 +1,6 @@
+{
+  "name": "SlatePad",
+  "description": "Tablet-optimized customizable native Android launcher with local-only profiles, free placement, app widgets, gestures, biometric app lock, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
